@@ -44,7 +44,7 @@ print(f"The average of all the scores is {rounded_average}") """
 # Hint: look closely at the "episodes" values. Does every
 # anime have a number?
 # ------------------------------------------------------------
-episode_count = []
+""" episode_count = []
 the_anime = []
 for anime in anime_list:
     try:
@@ -54,7 +54,7 @@ for anime in anime_list:
         mos = max(the_anime)
     except:
         continue
-print(f"{mos} has {most} episodes")
+print(f"{mos} has {most} episodes") """
 
 
 
@@ -64,6 +64,14 @@ print(f"{mos} has {most} episodes")
 # dictionary with a "name" key (for example, "Comedy").
 # Print the title of every anime that has the genre "Comedy".
 # ------------------------------------------------------------
+anime_genre = []
+for anime in anime_list:
+    for genre in anime["genres"]:
+        if genre["name"].lower() == "comedy":
+            anime_genre.append(anime["title"])
+            break
+        
+print(anime_genre)
 
 
 

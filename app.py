@@ -85,5 +85,9 @@ while True:
         for move in movedata:
             if move["type"] in pokemon["type"]:
                 print(move["ename"])
+            else:
+                print(f"This is not one of the pokemon searched for ")
+                break
+            continue
     break
 
