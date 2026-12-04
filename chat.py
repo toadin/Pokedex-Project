@@ -62,8 +62,9 @@ anime_list = [
     {"title": "Attack on Titan", "rating": 9.5},
     {"title": "Spy x Family", "rating": 8.1}
 ]
-top_anime = []
+
 def best_scores(anime_list):
+    top_anime = []
     for anime in anime_list:
         if anime["rating"] >= 9.0:
             top_anime.append(anime["title"])

@@ -27,12 +27,12 @@ print(f"There were {count} animes above the rating of 9.0") """
 # Calculate and print the average score of all the anime
 # in the list. Round the answer to 2 decimal places.
 # ------------------------------------------------------------
-""" count = 0
+count = 0
 for anime in anime_list:
     count += anime["score"]
 anime_average = count / len(anime_list)
 rounded_average = round(anime_average, 2)
-print(f"The average of all the scores is {rounded_average}") """
+print(f"The average of all the scores is {rounded_average}")
 
 
 
@@ -64,14 +64,14 @@ print(f"{mos} has {most} episodes") """
 # dictionary with a "name" key (for example, "Comedy").
 # Print the title of every anime that has the genre "Comedy".
 # ------------------------------------------------------------
-anime_genre = []
+""" anime_genre = []
 for anime in anime_list:
     for genre in anime["genres"]:
         if genre["name"].lower() == "comedy":
             anime_genre.append(anime["title"])
             break
         
-print(anime_genre)
+print(anime_genre) """
 
 
 
