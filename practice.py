@@ -52,15 +52,15 @@ data = [
 # Print the order name, sku, and price of every item with a
 # price greater than 50. Then print how many items there were.
 # ------------------------------------------------------------
-""" expensive = [] """
+expensive = []
 
-""" for order in data:
+for order in data:
     for item in order["items"]:
         if item["price"] > 50.0:
             expensive.append([order["name"], item["sku"], item["price"]])
 
 print(expensive)
-print("Number of expensive items:", len(expensive)) """
+print("Number of expensive items:", len(expensive))
 
 
 
@@ -92,11 +92,11 @@ print(round(average, 2)) """
 # Print the sku of the most expensive item, its price, and the
 # name of the order it belongs to.
 # ------------------------------------------------------------
-""" expensive_item = []
+expensive_item = []
 for order in data:
     for item in order["items"]:
         expensive_item.append([item["price"], item["sku"], order["name"]])
-print(max(expensive_item)) """
+print(max(expensive_item))
 
 
 

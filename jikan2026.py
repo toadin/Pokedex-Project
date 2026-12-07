@@ -19,8 +19,8 @@ for anime in anime_list:
     if anime["score"] > 9.0:
         count += 1
         animes.append([anime["title"], anime["score"]])
-print(animes, f"There were {count} animes with a score above 9.0") """
-
+print("Animes:",animes,"Amount:",count )
+ """
 
 
 # ------------------------------------------------------------
@@ -28,15 +28,15 @@ print(animes, f"There were {count} animes with a score above 9.0") """
 # Calculate and print the average score of all the anime
 # in the list. Round the answer to 2 decimal places.
 # ------------------------------------------------------------
-""" count = 0
+count = 0
 total = 0
 for anime in anime_list:
     total += anime["score"]
     count += 1
 anime_average = total / count
-rounded_average = round(anime_average, 2)
-print(rounded_average)
- """
+
+print(round(anime_average, 2))
+
 
 
 
@@ -47,7 +47,7 @@ print(rounded_average)
 # Hint: look closely at the "episodes" values. Does every
 # anime have a number?
 # ------------------------------------------------------------
-highest_episodes = 0
+""" highest_episodes = 0
 anime_title = []
 
 for anime in anime_list:
@@ -58,7 +58,7 @@ for anime in anime_list:
     except:
         continue
 
-print("Title:", anime_title, "Episodes:", highest_episodes)
+print("Title:", anime_title, "Episodes:", highest_episodes) """
     
 # ------------------------------------------------------------
 # Q4. Nested lists
