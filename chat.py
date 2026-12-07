@@ -141,7 +141,7 @@ for cup in tournaments:
                 games[game] = 1
 print(games) """
 
-total_score = 0
+""" total_score = 0
 count = 0
 average_score = []
 for cup in tournaments:
@@ -155,4 +155,85 @@ for cup in tournaments:
         rounded_average = round(average, 2)
         if player["rank"] <= 2 and rounded_average >= 85:
                 average_score.append([player["name"], cup["event"]])
-print(average_score)
+print(average_score) """
+
+anime_list = [
+    {
+        "title": "Attack on Titan",
+        "rating": 9.1,
+        "episodes": 87,
+        "genres": ["Action", "Drama"]
+    },
+    {
+        "title": "Naruto",
+        "rating": 8.3,
+        "episodes": 220,
+        "genres": ["Action", "Adventure"]
+    },
+    {
+        "title": "Death Note",
+        "rating": 9.0,
+        "episodes": 37,
+        "genres": ["Mystery", "Thriller"]
+    },
+    {
+        "title": "One Piece",
+        "rating": 9.2,
+        "episodes": 1100,
+        "genres": ["Action", "Adventure"]
+    },
+    {
+        "title": "Haikyuu",
+        "rating": 8.7,
+        "episodes": 85,
+        "genres": ["Sports", "Comedy"]
+    }
+]
+
+""" def high_rated_anime(anime_list):
+    best = []
+    for anime in anime_list:
+        if anime["rating"] >= 9.0:
+            best.append(anime["title"])
+    return best
+
+print(high_rated_anime(anime_list))
+
+def most_episodes(anime_list):
+    types = {}
+    for anime in anime_list:
+        for genre in anime["genres"]:
+            if genre in types:
+                types[genre] += 1
+            else:
+                types[genre] = 1
+    return types
+print(most_episodes(anime_list))
+
+def average_episodes(anime_list):
+    total = 0
+    count = 0
+    for anime in anime_list:
+        total += anime["episodes"]
+        count += 1
+    average = total / count
+    return round(average, 2)
+print(average_episodes(anime_list)) """
+
+def most_episodes(anime_list):
+    title = []
+    count = 0
+    for anime in anime_list:
+        if anime["episodes"] > count:
+            count = anime["episodes"]
+            title = anime["title"]
+
+
+    return title, count
+print(most_episodes(anime_list))
+
+
+
+
+            
+        
