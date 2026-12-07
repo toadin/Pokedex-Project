@@ -34,7 +34,6 @@ for anime in anime_list:
     total += anime["score"]
     count += 1
 anime_average = total / count
-
 print(round(anime_average, 2))
 
 
