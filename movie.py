@@ -20,11 +20,11 @@ with open("movies.json", "r", encoding="utf-8") as f:
 # Then print how many movies there were.
 # Hint: len() tells you how long a list is.
 # ------------------------------------------------------------
-""" cast = []
+cast = []
 for movie in movies:
     if len(movie["cast"]) > 45:
         cast.append([movie["title"], movie["year"], len(movie["cast"])])
-print(cast, len(cast)) """
+print(cast, len(cast))
 
 
 # ------------------------------------------------------------
@@ -35,7 +35,7 @@ print(cast, len(cast)) """
 # thumbnail_width?
 # ------------------------------------------------------------
 
-""" count = 0
+count = 0
 total = 0
 for movie in movies:
     try:
@@ -45,7 +45,7 @@ for movie in movies:
         continue
     average = total / count
         
-print(round(average, 2)) """
+print(round(average, 2))
 
 
 # ------------------------------------------------------------
@@ -53,7 +53,7 @@ print(round(average, 2)) """
 # Print the title, year, and cast size of the movie with the
 # largest cast.
 # ------------------------------------------------------------
-""" largest_cast = 0
+largest_cast = 0
 movie_title = []
 movie_year = []
 for movie in movies:
@@ -61,7 +61,7 @@ for movie in movies:
         largest_cast = len(movie["cast"])
         movie_title = movie["title"]
         movie_year = movie["year"]
-print(movie_title, movie_year, largest_cast) """
+print(movie_title, movie_year, largest_cast)
     
 
 
@@ -81,8 +81,4 @@ for movie in movies:
         if genre == "Western" and movie["year"] >= 2020:
             western.append(movie["title"])
 print(len(genre))
-            
-
-
-
 # ------------------------------------------------------------
