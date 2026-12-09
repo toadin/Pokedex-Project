@@ -16,75 +16,68 @@ movedata = json.load(moves)
 
 
 #Based on user input, show all moves that a pokemon could learn based on their type. For example, if Charizard is fire/fyling, show all fire and flying moves. HINT import the moves.json file too!
-languages = ("japanese", "chinese", "english","french")
+
+languages = ["japanese", "chinese", "english", "french"]
+
 while True:
-    language = input("Choose your language (japanese, chinese, english, french)").strip().lower()
+    language = input("Choose your language: ").lower()
+
     if language in languages:
         break
     else:
-        print("That language is not in the list. Please try again.")
+        print("That language is not in the list. Try again.")
+
 
 while True:
-    selected_type = input("Enter a Pokémon type: ").strip().casefold()
-    if not selected_type:
-        print("Please enter a type.")
-        continue
+    selected_type = input("Enter a Pokémon type: ").lower()
+    matches = []
 
-    matches = [
-        pokemon
-        for pokemon in data
-        if any(selected_type == kind.casefold() for kind in pokemon["type"])
-    ]
+    for pokemon in data:
+        for kind in pokemon["type"]:
+            if selected_type == kind.lower():
+                matches.append(pokemon)
 
-    if not matches:
-        print(f"No Pokémon found with the type '{selected_type}'.")
-        continue
+    if len(matches) == 0:
+        print("No Pokémon found with that type.")
+    else:
+        for pokemon in matches:
+            print(pokemon["name"][language])
+        break
 
-    for pokemon in matches:
-        print(pokemon["name"][language])
-    break
 
 while True:
-    selected_pokemon = input("Enter a Pokémon name: ").strip().casefold()
-    if not selected_pokemon:
-        print("Please enter a name.")
-        continue
+    selected_pokemon = input("Enter a Pokémon name: ").lower()
+    matches = []
 
-    matches = [
-        pokemon
-        for pokemon in data
-        if selected_pokemon in pokemon["name"][language].casefold()
-    ]
+    for pokemon in data:
+        if selected_pokemon in pokemon["name"][language].lower():
+            matches.append(pokemon)
 
-    if not matches:
-        print(f"No Pokémon found with the name '{selected_pokemon}'.")
-        continue 
+    if len(matches) == 0:
+        print("No Pokémon found with that name.")
+    else:
+        for pokemon in matches:
+            print(pokemon["name"][language])
+        break
 
-    for pokemon in matches:
-        print(pokemon["name"][language])
-    break
 
 while True:
-    pokemon_selected = input("Enter a Pokémon name for which you would like to know the moves: ").strip().casefold()
-    if not pokemon_selected:
-        print("Please enter a name.")
-        continue
+    pokemon_selected = input("Enter a Pokémon to see its moves: ").lower()
+    matches = []
 
-    matches = [
-        pokemon
-        for pokemon in data
-        if pokemon_selected in pokemon["name"][language].casefold()
-    ]
+    for pokemon in data:
+        if pokemon_selected == pokemon["name"][language].lower():
+            matches.append(pokemon)
 
-    if not matches:
-        print(f"This is not one of the '{selected_pokemon}'.")
-        continue
+    if len(matches) == 0:
+        print("No Pokémon found with that name. Try again.")
+    else:
+        for pokemon in matches:
+            print(pokemon["name"][language])
 
-    for pokemon in matches:
-        print(pokemon["name"][language])
-        for move in movedata:
-            if move["type"] in pokemon["type"]:
-                print(move["ename"])
+            for move in movedata:
+                if move["type"] in pokemon["type"]:
+                    print(move["ename"])
+        break
 
-    break
 
