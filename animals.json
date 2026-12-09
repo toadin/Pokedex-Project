@@ -1,0 +1,451 @@
+{
+  "animals": [
+    {
+      "name": "African Elephant",
+      "animal_class": "Mammal",
+      "diet": "Herbivore",
+      "weight_kg": 6000,
+      "lifespan_years": "65",
+      "habitats": [
+        "Savanna",
+        "Forest"
+      ],
+      "conservation": {
+        "status": "Endangered",
+        "population_trend": "Decreasing"
+      }
+    },
+    {
+      "name": "Lion",
+      "animal_class": "Mammal",
+      "diet": "Carnivore",
+      "weight_kg": 190,
+      "lifespan_years": "14",
+      "habitats": [
+        "Savanna",
+        "Grassland"
+      ],
+      "conservation": {
+        "status": "Vulnerable",
+        "population_trend": "Decreasing"
+      }
+    },
+    {
+      "name": "Giant Panda",
+      "animal_class": "Mammal",
+      "diet": "Herbivore",
+      "weight_kg": 100,
+      "lifespan_years": "20",
+      "habitats": [
+        "Forest",
+        "Mountains"
+      ],
+      "conservation": {
+        "status": "Vulnerable",
+        "population_trend": "Increasing"
+      }
+    },
+    {
+      "name": "Cheetah",
+      "animal_class": "Mammal",
+      "diet": "Carnivore",
+      "weight_kg": 54,
+      "lifespan_years": "12",
+      "habitats": [
+        "Savanna",
+        "Grassland"
+      ],
+      "conservation": {
+        "status": "Vulnerable",
+        "population_trend": "Decreasing"
+      }
+    },
+    {
+      "name": "Blue Whale",
+      "animal_class": "Mammal",
+      "diet": "Carnivore",
+      "weight_kg": 150000,
+      "lifespan_years": "80",
+      "habitats": [
+        "Ocean"
+      ],
+      "conservation": {
+        "status": "Endangered",
+        "population_trend": "Increasing"
+      }
+    },
+    {
+      "name": "Bottlenose Dolphin",
+      "animal_class": "Mammal",
+      "diet": "Carnivore",
+      "weight_kg": 300,
+      "lifespan_years": "45",
+      "habitats": [
+        "Ocean",
+        "Coast"
+      ],
+      "conservation": {
+        "status": "Least Concern",
+        "population_trend": "Stable"
+      }
+    },
+    {
+      "name": "Gray Wolf",
+      "animal_class": "Mammal",
+      "diet": "Carnivore",
+      "weight_kg": 40,
+      "lifespan_years": "8",
+      "habitats": [
+        "Forest",
+        "Tundra",
+        "Grassland"
+      ],
+      "conservation": {
+        "status": "Least Concern",
+        "population_trend": "Stable"
+      }
+    },
+    {
+      "name": "Polar Bear",
+      "animal_class": "Mammal",
+      "diet": "Carnivore",
+      "weight_kg": 450,
+      "lifespan_years": "25",
+      "habitats": [
+        "Arctic",
+        "Ocean"
+      ],
+      "conservation": {
+        "status": "Vulnerable",
+        "population_trend": "Decreasing"
+      }
+    },
+    {
+      "name": "Red Kangaroo",
+      "animal_class": "Mammal",
+      "diet": "Herbivore",
+      "weight_kg": 85,
+      "lifespan_years": "22",
+      "habitats": [
+        "Desert",
+        "Grassland"
+      ],
+      "conservation": {
+        "status": "Least Concern",
+        "population_trend": "Stable"
+      }
+    },
+    {
+      "name": "Brown Bear",
+      "animal_class": "Mammal",
+      "diet": "Omnivore",
+      "weight_kg": 360,
+      "lifespan_years": "25",
+      "habitats": [
+        "Forest",
+        "Mountains",
+        "Tundra"
+      ],
+      "conservation": {
+        "status": "Least Concern",
+        "population_trend": "Stable"
+      }
+    },
+    {
+      "name": "Hippopotamus",
+      "animal_class": "Mammal",
+      "diet": "Herbivore",
+      "weight_kg": 1500,
+      "lifespan_years": "40",
+      "habitats": [
+        "Rivers",
+        "Wetlands"
+      ],
+      "conservation": {
+        "status": "Vulnerable",
+        "population_trend": "Decreasing"
+      }
+    },
+    {
+      "name": "Giraffe",
+      "animal_class": "Mammal",
+      "diet": "Herbivore",
+      "weight_kg": 1200,
+      "lifespan_years": "25",
+      "habitats": [
+        "Savanna"
+      ],
+      "conservation": {
+        "status": "Vulnerable",
+        "population_trend": "Decreasing"
+      }
+    },
+    {
+      "name": "Sumatran Orangutan",
+      "animal_class": "Mammal",
+      "diet": "Omnivore",
+      "weight_kg": 70,
+      "lifespan_years": "45",
+      "habitats": [
+        "Forest"
+      ],
+      "conservation": {
+        "status": "Critically Endangered",
+        "population_trend": "Decreasing"
+      }
+    },
+    {
+      "name": "Bald Eagle",
+      "animal_class": "Bird",
+      "diet": "Carnivore",
+      "weight_kg": 5,
+      "lifespan_years": "20",
+      "habitats": [
+        "Forest",
+        "Wetlands"
+      ],
+      "conservation": {
+        "status": "Least Concern",
+        "population_trend": "Increasing"
+      }
+    },
+    {
+      "name": "Emperor Penguin",
+      "animal_class": "Bird",
+      "diet": "Carnivore",
+      "weight_kg": 30,
+      "lifespan_years": "20",
+      "habitats": [
+        "Arctic",
+        "Ocean",
+        "Coast"
+      ],
+      "conservation": {
+        "status": "Near Threatened",
+        "population_trend": "Decreasing"
+      }
+    },
+    {
+      "name": "Ostrich",
+      "animal_class": "Bird",
+      "diet": "Omnivore",
+      "weight_kg": 120,
+      "lifespan_years": "40",
+      "habitats": [
+        "Savanna",
+        "Desert"
+      ],
+      "conservation": {
+        "status": "Least Concern",
+        "population_trend": "Stable"
+      }
+    },
+    {
+      "name": "Peregrine Falcon",
+      "animal_class": "Bird",
+      "diet": "Carnivore",
+      "weight_kg": 1,
+      "lifespan_years": "15",
+      "habitats": [
+        "Mountains",
+        "Coast",
+        "Cities"
+      ],
+      "conservation": {
+        "status": "Least Concern",
+        "population_trend": "Increasing"
+      }
+    },
+    {
+      "name": "Greater Flamingo",
+      "animal_class": "Bird",
+      "diet": "Omnivore",
+      "weight_kg": 3,
+      "lifespan_years": "30",
+      "habitats": [
+        "Wetlands",
+        "Lakes"
+      ],
+      "conservation": {
+        "status": "Least Concern",
+        "population_trend": "Increasing"
+      }
+    },
+    {
+      "name": "Komodo Dragon",
+      "animal_class": "Reptile",
+      "diet": "Carnivore",
+      "weight_kg": 70,
+      "lifespan_years": "30",
+      "habitats": [
+        "Forest",
+        "Grassland"
+      ],
+      "conservation": {
+        "status": "Endangered",
+        "population_trend": "Decreasing"
+      }
+    },
+    {
+      "name": "Green Sea Turtle",
+      "animal_class": "Reptile",
+      "diet": "Herbivore",
+      "weight_kg": 160,
+      "lifespan_years": "80",
+      "habitats": [
+        "Ocean",
+        "Coast"
+      ],
+      "conservation": {
+        "status": "Endangered",
+        "population_trend": "Decreasing"
+      }
+    },
+    {
+      "name": "Saltwater Crocodile",
+      "animal_class": "Reptile",
+      "diet": "Carnivore",
+      "weight_kg": 450,
+      "lifespan_years": "70",
+      "habitats": [
+        "Wetlands",
+        "Coast",
+        "Ocean"
+      ],
+      "conservation": {
+        "status": "Least Concern",
+        "population_trend": "Stable"
+      }
+    },
+    {
+      "name": "King Cobra",
+      "animal_class": "Reptile",
+      "diet": "Carnivore",
+      "weight_kg": 6,
+      "lifespan_years": "20",
+      "habitats": [
+        "Forest",
+        "Wetlands"
+      ],
+      "conservation": {
+        "status": "Vulnerable",
+        "population_trend": "Decreasing"
+      }
+    },
+    {
+      "name": "Galapagos Tortoise",
+      "animal_class": "Reptile",
+      "diet": "Herbivore",
+      "weight_kg": 250,
+      "lifespan_years": "100",
+      "habitats": [
+        "Grassland",
+        "Mountains"
+      ],
+      "conservation": {
+        "status": "Vulnerable",
+        "population_trend": "Increasing"
+      }
+    },
+    {
+      "name": "Great White Shark",
+      "animal_class": "Fish",
+      "diet": "Carnivore",
+      "weight_kg": 1100,
+      "lifespan_years": "70",
+      "habitats": [
+        "Ocean",
+        "Coast"
+      ],
+      "conservation": {
+        "status": "Vulnerable",
+        "population_trend": "Decreasing"
+      }
+    },
+    {
+      "name": "Clownfish",
+      "animal_class": "Fish",
+      "diet": "Omnivore",
+      "weight_kg": 0.25,
+      "lifespan_years": "10",
+      "habitats": [
+        "Ocean",
+        "Coral Reef"
+      ],
+      "conservation": {
+        "status": "Least Concern",
+        "population_trend": "Stable"
+      }
+    },
+    {
+      "name": "Whale Shark",
+      "animal_class": "Fish",
+      "diet": "Carnivore",
+      "weight_kg": 11000,
+      "habitats": [
+        "Ocean",
+        "Coral Reef"
+      ],
+      "conservation": {
+        "status": "Endangered",
+        "population_trend": "Decreasing"
+      }
+    },
+    {
+      "name": "Axolotl",
+      "animal_class": "Amphibian",
+      "diet": "Carnivore",
+      "weight_kg": 0.2,
+      "lifespan_years": "12",
+      "habitats": [
+        "Lakes"
+      ],
+      "conservation": {
+        "status": "Critically Endangered",
+        "population_trend": "Decreasing"
+      }
+    },
+    {
+      "name": "American Bullfrog",
+      "animal_class": "Amphibian",
+      "diet": "Carnivore",
+      "weight_kg": 0.5,
+      "lifespan_years": "8",
+      "habitats": [
+        "Wetlands",
+        "Lakes"
+      ],
+      "conservation": {
+        "status": "Least Concern",
+        "population_trend": "Stable"
+      }
+    },
+    {
+      "name": "Golden Poison Frog",
+      "animal_class": "Amphibian",
+      "diet": "Carnivore",
+      "weight_kg": 0.001,
+      "habitats": [
+        "Forest"
+      ],
+      "conservation": {
+        "status": "Endangered",
+        "population_trend": "Decreasing"
+      }
+    },
+    {
+      "name": "Chinese Giant Salamander",
+      "animal_class": "Amphibian",
+      "diet": "Carnivore",
+      "weight_kg": 25,
+      "habitats": [
+        "Rivers",
+        "Mountains"
+      ],
+      "conservation": {
+        "status": "Critically Endangered",
+        "population_trend": "Decreasing"
+      }
+    }
+  ]
+}
