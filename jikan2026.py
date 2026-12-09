@@ -46,14 +46,18 @@ print(round(anime_average, 2)) """
 # Hint: look closely at the "episodes" values. Does every
 # anime have a number?
 # ------------------------------------------------------------
-weights = [anime["episodes"] for anime in anime_list]
-greatest_weight = max(weights)
+episodes = []
 
 for anime in anime_list:
-    if anime["weight"] == greatest_weight:
-        print(anime["episodes"], greatest_weight)
+    try:
+        episodes.append(anime["episodes"])
+    except:
+        continue
+most = max(episodes)
 
-
+for anime in anime_list:
+    if anime["episodes"] == most:
+        print(anime["title"], most)
 
 
     
